@@ -1,0 +1,15 @@
+C:\Users\Jose Chaverra\Documents\jose_chaverra_animal\Consola\bin\Debug\net9.0\Consola.exe
+C:\Users\Jose Chaverra\Documents\jose_chaverra_animal\Consola\bin\Debug\net9.0\Consola.deps.json
+C:\Users\Jose Chaverra\Documents\jose_chaverra_animal\Consola\bin\Debug\net9.0\Consola.runtimeconfig.json
+C:\Users\Jose Chaverra\Documents\jose_chaverra_animal\Consola\bin\Debug\net9.0\Consola.dll
+C:\Users\Jose Chaverra\Documents\jose_chaverra_animal\Consola\bin\Debug\net9.0\Consola.pdb
+C:\Users\Jose Chaverra\Documents\jose_chaverra_animal\Consola\obj\Debug\net9.0\Consola.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jose Chaverra\Documents\jose_chaverra_animal\Consola\obj\Debug\net9.0\Consola.AssemblyInfoInputs.cache
+C:\Users\Jose Chaverra\Documents\jose_chaverra_animal\Consola\obj\Debug\net9.0\Consola.AssemblyInfo.cs
+C:\Users\Jose Chaverra\Documents\jose_chaverra_animal\Consola\obj\Debug\net9.0\Consola.csproj.CoreCompileInputs.cache
+C:\Users\Jose Chaverra\Documents\jose_chaverra_animal\Consola\obj\Debug\net9.0\Consola.sourcelink.json
+C:\Users\Jose Chaverra\Documents\jose_chaverra_animal\Consola\obj\Debug\net9.0\Consola.dll
+C:\Users\Jose Chaverra\Documents\jose_chaverra_animal\Consola\obj\Debug\net9.0\refint\Consola.dll
+C:\Users\Jose Chaverra\Documents\jose_chaverra_animal\Consola\obj\Debug\net9.0\Consola.pdb
+C:\Users\Jose Chaverra\Documents\jose_chaverra_animal\Consola\obj\Debug\net9.0\Consola.genruntimeconfig.cache
+C:\Users\Jose Chaverra\Documents\jose_chaverra_animal\Consola\obj\Debug\net9.0\ref\Consola.dll
